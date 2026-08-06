@@ -1,0 +1,56 @@
+ CS50 Homepage Documentation
+
+HTML Tags Used
+
+1. `<nav>` – Creates the navigation bar that allows users to move between the Home, About, Projects, and Contact pages of the portfolio.
+2. `<a>` – Creates hyperlinks for page navigation, viewing the CV, and linking to GitHub, LinkedIn, email, and phone.
+3. `<section>` – Organizes related content into logical sections such as the hero, projects, and about sections.
+4. `<div>` – Groups elements together to structure the page and create responsive layouts using Bootstrap.
+5. `<h1>` – Displays the main heading on each page.
+6. `<h2>` – Displays subheadings to organize and separate content.
+7. `<p>` – Displays descriptive text, project summaries, and personal information.
+8. `<ul>` – Creates unordered lists such as the goals and contact information.
+9. `<li>` – Represents individual items within an unordered list.
+10. `<form>` – Creates the contact form used to collect visitor information.
+11. `<label>` – Provides descriptive text for each input field in the contact form.
+12. `<input>` – Allows visitors to enter information such as their first name, last name, and email address.
+13. `<textarea>` – Allows visitors to type a longer message in the contact form.
+14. `<button>` – Creates clickable buttons for submitting the contact form and viewing the CV.
+15. `<img>` – Displays images representing projects in the Projects section.
+16. `<i>` – Displays Font Awesome icons for GitHub, LinkedIn, email, and phone.
+17. `<span>` – Styles specific words or phrases independently from the surrounding text.
+
+CSS Properties Used
+
+1. `background-image` – Adds background images and gradient overlays to create the portfolio's visual theme.
+2. `background-color` – Sets the background colour of pages and individual components.
+3. `background-size` – Controls how the background image fills the browser window.
+4. `background-position` – Positions the background image to achieve the desired layout.
+5. `color` – Sets the colour of text, icons, and buttons.
+6. `font-family` – Specifies the fonts used throughout the website.
+7. `font-size` – Controls the size of text elements.
+8. `font-weight` – Adjusts the thickness of text for emphasis.
+9. `font-style` – Applies styles such as italic to selected text.
+10. `text-align` – Aligns text to the left, centre, or right.
+11. `text-decoration` – Removes or adds text decorations such as link underlines.
+12. `padding` – Adds space inside an element between its content and border.
+13. `margin` – Creates space outside an element to separate it from surrounding elements.
+14. `width` – Specifies the width of an element.
+15. `max-width` – Prevents elements from becoming wider than a specified size.
+16. `display` – Determines how elements are displayed and positioned on the page.
+17. `justify-content` – Aligns Flexbox items horizontally within a container.
+18. `align-items` – Aligns Flexbox items vertically within a container.
+19. `gap` – Controls the spacing between Flexbox or Grid items.
+20. `border-radius` – Rounds the corners of elements such as buttons, forms, and cards.
+21. `box-shadow` – Adds shadow effects to elements to create depth.
+22. `list-style` – Removes or customizes list markers such as bullet points.
+23. `transition` – Creates smooth animations when CSS properties change.
+24. `opacity` – Adjusts the transparency of elements.
+
+ JavaScript
+
+JavaScript was used to listen for the submission of the contact form using `addEventListener()`, prevent the page from reloading with `event.preventDefault()`, and display a confirmation alert after a successful submission to improve the user experience.
+
+ Bootstrap
+
+Bootstrap was used to create a responsive portfolio by implementing the `container`, `row`, and `col-md-6` grid classes for layout, together with components such as `form-control`, `btn`, `card`, and spacing utilities like `mt-5` and `mb-3` to produce a clean, responsive, and consistent interface across different screen sizes.

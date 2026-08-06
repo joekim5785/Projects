@@ -1,0 +1,223 @@
+body {
+    background-color: #2F2A28;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url(code-bg.webp);
+    background-repeat: no-repeat;
+    background-position: 100% center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #F5F2ED;
+    font-family: "Montserrat",
+        sans-serif;
+    margin: 45px;
+    text-align: center;
+
+}
+
+.section {
+    padding: 0.5rem 2rem 1rem 2rem;
+}
+
+.nav-btn {
+    background-color: #3A3432;
+    color: black;
+    padding: 15px 20px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-family: fantasy;
+    margin-top: 25px;
+}
+
+.nav-btn:hover {
+    color: #C8A46B;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
+}
+
+.nav-btn a {
+    color: #F5F2ED;
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration-color 0.3s ease;
+    margin: 0 18px;
+}
+
+.tag {
+    text-align: left;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.motto {
+    text-align: left;
+    font-family: "Space Grotesk", sans-serif;
+    font-style: oblique;
+    font-weight: 800;
+    padding: 15px;
+    width: 500px;
+    font-size: 40px;
+    box-sizing: border-box;
+}
+
+.goal {
+
+    box-sizing: border-box;
+    padding: 15px;
+    width: 450px;
+    font-style: italic;
+    font-weight: 600;
+    margin: 30px;
+
+
+
+}
+
+.touch {
+    text-align: center;
+    font-size: 70px;
+    font-family: Blippo, fantasy;
+    color: white;
+}
+
+.icons {
+    text-align: right;
+}
+
+.idea {
+    text-align: center;
+    font-family: Apple Chancery, cursive;
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 20px;
+    color: white;
+
+}
+
+.list_about {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+
+}
+
+section {
+    font-family: Impact, fantasy;
+    font-size: 40px;
+}
+
+label {
+    color: white;
+    font-size: 20px;
+}
+
+.contact-form {
+    background-color: #3A3432;
+    padding: 30px;
+    border-radius: 15px;
+
+}
+
+.form-control {
+    background: #2F2A28;
+    color: #F5F2ED;
+    border: 1px solid #4A4441;
+}
+
+.form-control:focus {
+    border-color: #C8A46B;
+    box-shadow: none;
+}
+
+.card {
+    background: #3A3432;
+    color: #F5F2ED;
+    border: 1px solid #4A4441;
+    border-radius: 15px;
+}
+
+.card-title {
+    color: #C8A46B;
+}
+
+.btn-primary {
+    background-color: #C8A46B;
+    border: none;
+    color: #2F2A28;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #D9B87A;
+}
+
+text-body-secondary {
+    opacity: .15;
+
+}
+
+.h-title {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    font-weight: 900;
+    color: #F5F2ED;
+    line-height: 1;
+    letter-spacing: -2px;
+    margin-bottom: 0.5rem;
+    text-align: left;
+    margin: 30px;
+    box-sizing: border-box;
+}
+
+.highlight {
+    color: #C8A46B;
+}
+
+.h-subtitle {
+    font-family: "Playfair Display", serif;
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: #B8B2AD;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    text-align: left;
+    margin: 20px;
+
+
+}
+
+footer {
+    background-color: #3A3432;
+
+    text-align: center;
+    margin: 20px;
+    padding: 15px 20px;
+    border-radius: 50px;
+    gap: 25px;
+
+
+}
+
+.fa-linkedin {
+    color: #0A66C2;
+    font-size: 35px;
+}
+
+.fa-github {
+    color: #181717;
+    font-size: 35px;
+}
+
+.fa-phone {
+    color: #25D366;
+    font-size: 35px;
+}
+
+.fa-envelope {
+    color: #C8A46B;
+    font-size: 35px;
+}
